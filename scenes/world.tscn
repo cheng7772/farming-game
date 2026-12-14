@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://daw2txdp22h16"]
+
+[node name="World" type="Node2D" unique_id=173113958]
+
+[node name="Label" type="Label" parent="." unique_id=1694626216]
+offset_left = 121.0
+offset_top = 76.0
+offset_right = 206.0
+offset_bottom = 99.0
+text = "Hello Farm"
